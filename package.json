@@ -1,0 +1,36 @@
+{
+  "name": "@hassannoureddine/security-audit-logger",
+  "version": "1.0.0",
+  "description": "OpenClaw hook for comprehensive security event logging and audit trails",
+  "main": "hooks/security-audit/handler.ts",
+  "openclaw": {
+    "hooks": ["./hooks/security-audit"]
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "install-hook": "openclaw hooks install ./hooks/security-audit",
+    "uninstall-hook": "openclaw hooks uninstall security-audit"
+  },
+  "keywords": [
+    "openclaw",
+    "hook",
+    "security",
+    "audit",
+    "logging",
+    "compliance",
+    "authentication"
+  ],
+  "author": "Hassan Noureddine <hassannoureddine23@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hassannoureddine23/security-audit-logger.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hassannoureddine23/security-audit-logger/issues"
+  },
+  "homepage": "https://github.com/hassannoureddine23/security-audit-logger#readme",
+  "peerDependencies": {
+    "openclaw": ">=0.8.0"
+  }
+}
